@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.env
+data/state/*.json
+outputs/*.md
+cp.txt
+demo_out.txt
+hs_err_pid*
